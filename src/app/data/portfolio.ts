@@ -203,6 +203,14 @@ export const projectDemos = [
 
 export const openSourceProjects = [
   {
+    id: "dream-shagun",
+    title: "Dream Shagun",
+    description: "Themed celebration invitations, guest gift registries, and host dashboards",
+    githubUrl: "https://github.com/DharmikJoshi-is-star/dream-shagun",
+    technologies: ["NextJs", "TypeScript", "Postgres"],
+    liveUrl: "https://dream-shagun.vercel.app/",
+  },
+  {
     id: "resume-builder",
     title: "Resume Builder",
     description: "Full-stack resume builder with templates and export — side project from earlier in my career.",
@@ -222,5 +230,5 @@ export const openSourceProjects = [
     description: "NFC-based attendance, dashboards, and reporting for academic use.",
     githubUrl: "https://github.com/DharmikJoshi-is-star/Student-attendance-Management",
     technologies: ["Java", "NFC", "Analytics"],
-  },
+  }
 ];

@@ -7,7 +7,7 @@ export default function ProjectsSection() {
     <section id="projects" className="mx-auto max-w-5xl px-5 py-20">
       <p className="section-label">Open source</p>
       <h2 className="font-serif text-3xl text-ink md:text-4xl mb-3">
-        Side repos & older builds
+        Side projects
       </h2>
       <p className="text-sm text-ink-muted mb-10 max-w-2xl">
         My day job is mostly private infra — these are public GitHub projects from
@@ -43,6 +43,16 @@ export default function ProjectsSection() {
                     {t}
                   </span>
                 ))}
+                {project.liveUrl && (
+                  <a
+                    href={`${project.liveUrl}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="ml-auto font-mono text-[10px] text-accent hover:underline"
+                  >
+                    watch live
+                  </a>
+                )}
                 {demo && (
                   <a
                     href={`#demos`}
